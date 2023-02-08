@@ -1,3 +1,14 @@
+## Running the tests
+* To run all tests, run `rspec` from the project root.
+* To run a specific test by line number, run `rspec spec/file_name_spec.rb:line_number` from the project root.
+   * e.g., `rspec spec/gh_progress_report/file_management_spec.rb:14`
+* If you prefix the command with `DEBUG=true` the tests will print extra debug information, including:
+  * The command to be run.  (Thus, you can run the program on your own while debugging.)
+  * The standard output
+  * The standard error
+
+## Writing tests
+
 Notes on helpers available for writing end-to-end tests.
 
 The methods below are in `helpers/gradebook_runner.rb`
