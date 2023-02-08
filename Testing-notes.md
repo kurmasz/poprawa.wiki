@@ -1,4 +1,4 @@
-Notes on helpers available for writing system tests.
+Notes on helpers available for writing end-to-end tests.
 
 The files below are in `helpers/gradebook_runner.rb`
 
