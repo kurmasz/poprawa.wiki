@@ -6,6 +6,9 @@
   * The command to be run.  (Thus, you can run the program on your own while debugging.)
   * The standard output
   * The standard error
+* Tests tagged with `github` use an external GitHub Repo (see note below).  To run these tests add `--tag github`.
+  * There is a line near the top of `spec_helper.rb` that disables them by default.
+* Tests tagged with `slow` take a long time to run. They are run by default; but, to exclude them, add `--tag ~slow`
 
 ## Writing tests
 
@@ -30,3 +33,10 @@ The methods below are in `helpers/gradebook_runner.rb`
     * The `args` param is `*args`, meaning you can pass as many args as you like. 
 
 
+## External GitHub Directory
+
+The directory `spec/output/poprawa-github-test` is expected to be a separate, external GitHub directory that is writable by the person running the tests.  Tests tagged with `github` modify files in a (presumed) GitHub repo, then add/commit/push to that repo. We didn't want those git actions performed on the main Poprawa repo because 
+   1. Doing so would clutter the commit history, and 
+   2. People who clone the repo without forking would run into errors.
+
+These tests are not run by default.  To run them add `--tag github` to the `rspec` command line.
