@@ -14,19 +14,6 @@
   * If an output file is overwritten, copy the original to another file with `~` appended to the filename.
      * Pending tests already in `command_line_spec`
   * Add an `--input`/`-i` option to workbook_builder that overrides the `roster_file` config item.
-  * If `info_sheet_name` is missing from the config file, use "info" as a default.  
-    * Print a message on stdout indicating the use of the default.
-    * Pending tests already in `config_file_spec.rb`
-  * If `info_sheet_config` is missing from the config file, use  `{ lname: "Last Name" }, { fname: "First Name" },` as a default.
-    * Print a message on stdout indicating the use of the default.
-    * Pending tests already in `config_file_spec.rb`
-  * Complain and exit if `categories` is missing from the config file.  (No default)
-    * Pending tests already in `config_file_spec.rb`
-  * Complain and exit if `categories` is present but empty.  (No default)
-    * Pending tests already in `config_file_spec.rb`
-  * Complain and exit if any category is missing a `key` (No default)
-  * If `attendance` used, complain and exit if either `first_sunday` or `last_saturday` is missing.
-     * Pending tests already in `config_file_spec.rb`
   * Complain and exit if any date in the attendence config doesn't parse
      * No pending tests yet.  Place in `config_file_spec.rb`
 
@@ -39,3 +26,9 @@
   * If `category[:progress_thresholds]` is `nil`, then don't generate a graph.
   * (Notice that `m` is "meets_expectations", not "mastered")
 * Finish the incomplete specs at the end of `workbook_builder/command_line_spec`
+* If `info_sheet_name` is missing from the config file, use "info" as a default.  
+* If `info_sheet_config` is missing from the config file, use  `{ lname: "Last Name" }, { fname: "First Name" },` as a default.
+* Complain and exit if `categories` is missing from the config file.  (No default)
+* Complain and exit if `categories` is present but empty.  (No default)
+* Generate a new category key if one is not specified.
+* If `attendance` used, complain and exit if either `first_sunday` or `last_saturday` is missing.
