@@ -12,7 +12,10 @@
   * Add a `roster_header:` option to the workbook config. It should default to `true`.
     If `false`, then configure the CSV reader not to expect a header row. (Look for comment qqq1 in workbook_builder#parse_csv_userinfo.
     (This is a simple change. The more important thing is to test it using an input file without a header row.)
+  * Change `short_name` to `short_title` in the categories config.
 
+
+I think the ones below are complete:
 
 
   * Add a `--force`/`-f` option to workbook_builder that forces the overwriting of an output file without asking.
