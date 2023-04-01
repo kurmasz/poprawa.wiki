@@ -9,12 +9,18 @@
 # Anybody
 
 ## Workbook Builder
+  * Add a `roster_header:` option to the workbook config. It should default to `true`.
+    If `false`, then configure the CSV reader not to expect a header row. (Look for comment qqq1 in workbook_builder#parse_csv_userinfo.
+    (This is a simple change. The more important thing is to test it using an input file without a header row.)
+
+
+
   * Add a `--force`/`-f` option to workbook_builder that forces the overwriting of an output file without asking.
      * Pending tests already in `command_line_spec`
   * If an output file is overwritten, copy the original to another file with `~` appended to the filename.
      * Pending tests already in `command_line_spec`
   * Add an `--input`/`-i` option to workbook_builder that overrides the `roster_file` config item.
-  * Complain and exit if any date in the attendence config doesn't parse
+  * Complain and exit if any date in the attendance config doesn't parse
      * No pending tests yet.  Place in `config_file_spec.rb`
 
 
