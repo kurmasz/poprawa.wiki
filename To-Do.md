@@ -5,6 +5,9 @@
 # Zack
 * Set up with bundler
 * Add a Proc option to workbook_builder's roster_config. (And test.)
+* Is there a way to script Excel to configure the print layout for the attendance sheet (e.g., pin rows?)
+* Does the github script need to reference :info_sheet_config (it is the only part of the info sheet config that is referenced).
+  If we do, then add test to gh_config_file_spec.
 
 # Anybody
 
