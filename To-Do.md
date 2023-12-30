@@ -13,12 +13,13 @@
 
 # Anybody
 
-## Testing
+## Workbook Builder Testing
   * Verify that workbook_builder works without specifying info_sheet_name
   * Verify that workbook_builder works using a different info_sheet_name
   * Same with attendance.
   * If config file specifies attendance_sheet_name, then warn if no attendance sheet.
-
+  * Complain and exit if any date in the attendance config doesn't parse
+     * No pending tests yet.  Place in `wb_config_file_spec.rb`
 
 
 ## Workbook Builder
@@ -29,8 +30,7 @@
 
 
 I think the ones below are complete:  
-  * Complain and exit if any date in the attendance config doesn't parse
-     * No pending tests yet.  Place in `config_file_spec.rb`
+
 
 
 
