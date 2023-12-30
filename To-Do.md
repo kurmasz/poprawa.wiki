@@ -28,12 +28,6 @@
     (This is a simple change. The more important thing is to test it using an input file without a header row.)
   * Add an `--input` flag to workbook_builder that overrides the input file.
 
-
-I think the ones below are complete:  
-
-
-
-
 # Completed 
 * Move the "grade threshold" data to the config file.
   * Specifically, I put sample `progress_thresholds` data in `spec/data/testWorkbook_config.rb`.  
