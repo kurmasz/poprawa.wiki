@@ -9,7 +9,7 @@
 * Does the github script need to reference `:info_sheet_config` (it is the only part of the info sheet config that is referenced).
   * If we do, then add test to gh_config_file_spec.
   * Do we want to allow an alternate `num_info_columns` in place of the full info_sheet_config?
-
+* Add a "Kielce-like" feature for searching out and loading "helper" config code.
 
 # Anybody
 
