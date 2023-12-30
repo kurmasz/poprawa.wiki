@@ -28,14 +28,7 @@
   * Add an `--input` flag to workbook_builder that overrides the input file.
 
 
-I think the ones below are complete:
-
-
-  * Add a `--force`/`-f` option to workbook_builder that forces the overwriting of an output file without asking.
-     * Pending tests already in `command_line_spec`
-  * If an output file is overwritten, copy the original to another file with `~` appended to the filename.
-     * Pending tests already in `command_line_spec`
-  * Add an `--input`/`-i` option to workbook_builder that overrides the `roster_file` config item.
+I think the ones below are complete:  
   * Complain and exit if any date in the attendance config doesn't parse
      * No pending tests yet.  Place in `config_file_spec.rb`
 
