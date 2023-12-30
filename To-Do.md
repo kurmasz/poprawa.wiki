@@ -4,10 +4,11 @@
 
 # Zack
 * Set up with bundler
-* Add a Proc option to workbook_builder's roster_config. (And test.)
 * Is there a way to script Excel to configure the print layout for the attendance sheet (e.g., pin rows?)
 * Does the github script need to reference :info_sheet_config (it is the only part of the info sheet config that is referenced).
-  If we do, then add test to gh_config_file_spec.
+  * If we do, then add test to gh_config_file_spec.
+  * Do we want to allow an alternate `num_info_columns` in place of the full info_sheet_config?
+
 
 # Anybody
 
@@ -16,6 +17,7 @@
     If `false`, then configure the CSV reader not to expect a header row. (Look for comment qqq1 in workbook_builder#parse_csv_userinfo.
     (This is a simple change. The more important thing is to test it using an input file without a header row.)
   * Add an `--input` flag to workbook_builder that overrides the input file.
+
 
 I think the ones below are complete:
 
